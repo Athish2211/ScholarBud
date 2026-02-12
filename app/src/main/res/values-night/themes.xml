@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+        <!-- Add this item to style all Material Alert Dialogs -->
+        <item name="materialAlertDialogTheme">@style/App.MaterialAlertDialogTheme</item>
+    </style>
+
+    <!-- Add these new styles to the same file -->
+    <style name="App.MaterialAlertDialogTheme" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/App.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/App.DialogButton</item>
+    </style>
+
+    <style name="App.DialogButton" parent="Widget.Material3.Button">
+        <!-- This empty style inherits from the contained button style in M3 -->
+    </style>
+</resources>
